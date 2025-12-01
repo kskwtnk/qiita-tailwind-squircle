@@ -1,33 +1,32 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
-import './App.css'
-
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
+      <div className="p-10 grid gap-5">
+        <div className="bg-gray-100 p-10 text-center rounded-xs">
+          rounded xs
+        </div>
+        <div className="bg-gray-100 p-10 text-center rounded-sm">
+          rounded sm
+        </div>
+        <div className="bg-gray-100 p-10 text-center rounded-md">
+          rounded md
+        </div>
+        <div className="bg-gray-100 p-10 text-center rounded-lg">
+          rounded lg
+        </div>
+        <div className="bg-gray-100 p-10 text-center rounded-xl">
+          rounded xl
+        </div>
+        <div className="bg-gray-100 p-10 text-center rounded-2xl">
+          rounded 2xl
+        </div>
+        <div className="bg-gray-100 p-10 text-center rounded-3xl">
+          rounded 3xl
+        </div>
+        <div className="bg-gray-100 p-10 text-center rounded-4xl">
+          rounded 4xl
+        </div>
       </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
     </>
   )
 }
